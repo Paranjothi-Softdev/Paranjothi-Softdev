@@ -1,94 +1,99 @@
-# 👋 Hi, I'm Paranjothi
+# 🌌 PARANJOTHI | Developer Portfolio
 
-<h3 align="center">MCA Student | Aspiring Full Stack Developer</h3>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,40:312E81,100:7C3AED&height=230&section=header&text=PARANJOTHI&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MCA%20Student&descSize=18&descAlignY=58](https://capsule-render.vercel.app/api?type=waving\&color=0:0B1026,40:312E81,100:7C3AED\&height=230\&section=header\&text=PARANJOTHI\&fontSize=55\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=Full%20Stack%20Developer%20%7C%20MCA%20Student\&descSize=18\&descAlignY=58)" width="100%" alt="Animated purple developer banner"/>
+\</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Full+Stack+Web+Development;Python+Programmer;React+%26+JavaScript+Enthusiast;Building+Practical+Web+Applications" alt="Typing SVG" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=900&color=A78BFA&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Universe+%F0%9F%8C%8C;Python+%7C+JavaScript+%7C+React;Building+Modern+Web+Applications;Learning+%E2%80%A2+Building+%E2%80%A2+Improving](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=2500\&pause=900\&color=A78BFA\&center=true\&vCenter=true\&width=750\&lines=Welcome+to+my+GitHub+Universe+%F0%9F%8C%8C;Python+%7C+JavaScript+%7C+React;Building+Modern+Web+Applications;Learning+%E2%80%A2+Building+%E2%80%A2+Improving)" alt="Animated introduction"/>
 
-<p align="center">
-  <a href="https://github.com/Paranjothi-Softdev">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/paranjothi-va/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://leetcode.com/u/ParanjothiCode/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-  <a href="mailto:paranjothi.career@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+&#x20; \<br/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Paranjothi-Softdev&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile views"/>
-</p>
+&#x20; \<a href="[https://github.com/Paranjothi-Softdev](https://github.com/Paranjothi-Softdev)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/paranjothi-va/](https://www.linkedin.com/in/paranjothi-va/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="[https://leetcode.com/u/ParanjothiCode/](https://leetcode.com/u/ParanjothiCode/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:paranjothi.career\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+&#x20; \</a>
+\</p>
 
----
-
-## 🚀 About Me
-
-I'm **Paranjothi**, an MCA student at **Sathyabama Institute of Science and Technology**, passionate about software development and modern web technologies.
-
-- 🎓 Currently pursuing Master of Computer Applications (MCA).
-- 💻 Interested in Full Stack and Frontend Development.
-- 🌱 Learning and improving my skills in React, JavaScript and Node.js.
-- 🐍 Practising Python programming and Data Structures.
-- 🗄️ Exploring MongoDB and MySQL for database development.
-- 🎯 Interested in building practical applications and solving real-world problems.
-- 🤝 Open to learning opportunities, internships and developer collaborations.
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Paranjothi-Softdev&label=PROFILE%20VISITORS&color=8B5CF6&style=for-the-badge](https://komarev.com/ghpvc/?username=Paranjothi-Softdev\&label=PROFILE%20VISITORS\&color=8B5CF6\&style=for-the-badge)" alt="Profile visitors"/>
+\</p>
 
 ---
 
-## 💻 Technical Skills
+## 👨‍💻 About Me
+
+\<img align="right" width="180" src="[https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif](https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif)" alt="Developer coding animation"/>
+
+Hey! I'm **Paranjothi**, an MCA student at **Sathyabama Institute of Science and Technology**, interested in software engineering and modern web development.
+
+- 🎓 Master of Computer Applications (MCA).
+- 💻 Interested in Full Stack & Frontend Development.
+- 🐍 Practising Python and Data Structures.
+- ⚛️ Learning React and JavaScript.
+- 🌐 Exploring Node.js and Express.js.
+- 🗄️ Working with MongoDB and MySQL.
+- 🚀 Interested in developing practical applications.
+
+\<br clear="right"/>
+
+---
+
+## ⚡ My Technology Universe
 
 ### Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js" alt="Programming languages"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,js&theme=dark](https://skillicons.dev/icons?i=python,js\&theme=dark)" alt="Python and JavaScript"/>
+\</p>
 
 ### Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react" alt="Frontend technologies"/>
-</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,react&theme=dark](https://skillicons.dev/icons?i=html,css,react\&theme=dark)" alt="Frontend skills"/> \</p>
 
 ### Backend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend technologies"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express&theme=dark](https://skillicons.dev/icons?i=nodejs,express\&theme=dark)" alt="Backend skills"/>
+\</p>
 
-### Databases
+### Database Technologies
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Databases"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql&theme=dark](https://skillicons.dev/icons?i=mongodb,mysql\&theme=dark)" alt="Database skills"/>
+\</p>
 
-### Tools & Development Environment
+### Developer Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development tools"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" alt="Developer tools"/>
+\</p>
 
 ---
 
-## 📂 Projects
+## 🚀 Featured Projects
 
-### 1. Smart Job Application Tracker
+### 💼 Smart Job Application Tracker
 
-A web application concept for organizing and tracking job applications.
+A React-based application for organizing and tracking job applications.
 
-- Track company and job application details.
-- Manage application statuses.
+- Manage job application information.
+- Track Applied, Interview, Selected and Rejected statuses.
 - Search, filter and sort applications.
-- View application information through a dashboard.
+- Dashboard and application charts.
+- LocalStorage-based data persistence.
 
-**Technologies:** React.js, JavaScript, CSS, LocalStorage.
+**Stack:** React.js · JavaScript · CSS · LocalStorage
 
-### 2. E-Commerce Web Application
+### 🛒 E-Commerce Web Application
 
 An academic MERN stack project focused on online shopping functionality.
 
@@ -97,9 +102,9 @@ An academic MERN stack project focused on online shopping functionality.
 - Backend REST API development.
 - MongoDB database integration.
 
-**Technologies:** MongoDB, Express.js, React.js, Node.js.
+**Stack:** MongoDB · Express.js · React.js · Node.js
 
-### 3. Inventory Management System
+### 📦 Inventory Management System
 
 An academic project focused on managing inventory and stock information.
 
@@ -107,68 +112,66 @@ An academic project focused on managing inventory and stock information.
 - Manage supplier information.
 - Generate stock-related reports.
 
-**Technologies:** Python, SQL Database.
+**Stack:** Python · SQL
 
 ---
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Paranjothi-Softdev&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paranjothi-Softdev&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top Languages"/>
-</p>
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Paranjothi-Softdev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1026&title_color=A78BFA&icon_color=60A5FA&text_color=E2E8F0](https://github-readme-stats.vercel.app/api?username=Paranjothi-Softdev\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0B1026\&title_color=A78BFA\&icon_color=60A5FA\&text_color=E2E8F0)" alt="GitHub statistics"/>   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Paranjothi-Softdev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1026&title_color=A78BFA&text_color=E2E8F0](https://github-readme-stats.vercel.app/api/top-langs/?username=Paranjothi-Softdev\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0B1026\&title_color=A78BFA\&text_color=E2E8F0)" alt="Most used languages"/> \</p>
 
-<p align="center">
-  <img width="65%" src="https://streak-stats.demolab.com?user=Paranjothi-Softdev&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak"/>
-</p>
+\<p align="center">   \<img width="75%" src="[https://streak-stats.demolab.com?user=Paranjothi-Softdev&theme=tokyonight&hide_border=true&background=0B1026&ring=A78BFA&fire=60A5FA&currStreakLabel=A78BFA](https://streak-stats.demolab.com?user=Paranjothi-Softdev\&theme=tokyonight\&hide_border=true\&background=0B1026\&ring=A78BFA\&fire=60A5FA\&currStreakLabel=A78BFA)" alt="GitHub contribution streak"/> \</p>
 
 ---
 
-## 🧩 LeetCode Journey
+## 🧊 3D Contribution Landscape
 
-<p align="center">
-  <a href="https://leetcode.com/u/ParanjothiCode/">
-    <img src="https://leetcard.jacoblin.cool/ParanjothiCode?theme=dark&font=Baloo&ext=heatmap" alt="LeetCode Stats"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/ParanjothiCode/">
-    <img src="https://img.shields.io/badge/LeetCode-Visit_My_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/Paranjothi-Softdev/Paranjothi-Softdev/profile-3d-contrib/profile-night-rainbow.svg](https://raw.githubusercontent.com/Paranjothi-Softdev/Paranjothi-Softdev/profile-3d-contrib/profile-night-rainbow.svg)" width="100%" alt="3D GitHub contribution landscape"/>
+\</p>
 
 ---
 
-## 🎯 Current Focus
+## 🐍 Contribution Journey
 
-- Improving Python problem-solving skills.
-- Learning Data Structures and Algorithms.
-- Building responsive web applications using React.
-- Strengthening backend development with Node.js and Express.
-- Improving database knowledge with MongoDB and MySQL.
-- Preparing for software developer placement opportunities.
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/Paranjothi-Softdev/Paranjothi-Softdev/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Paranjothi-Softdev/Paranjothi-Softdev/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Animated contribution snake"/>
+\</p>
 
 ---
 
-## 🤝 Let's Connect
+## 🧠 LeetCode Journey
 
-<p align="center">
-  <a href="https://github.com/Paranjothi-Softdev">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/paranjothi-va/">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:paranjothi.career@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://leetcard.jacoblin.cool/ParanjothiCode?theme=dark&font=Baloo&ext=heatmap](https://leetcard.jacoblin.cool/ParanjothiCode?theme=dark\&font=Baloo\&ext=heatmap)" width="75%" alt="LeetCode statistics"/>
+\</p>
 
-<p align="center">
-  <i>"Learning continuously, building consistently, and growing one project at a time."</i>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://leetcode.com/u/ParanjothiCode/](https://leetcode.com/u/ParanjothiCode/)">
+&#x20;   \<img src="[https://img.shields.io/badge/EXPLORE_MY_LEETCODE_PROFILE-7C3AED?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/EXPLORE_MY_LEETCODE_PROFILE-7C3AED?style=for-the-badge\&logo=leetcode\&logoColor=white)" alt="Explore LeetCode"/>
+&#x20; \</a>
+\</p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:7C3AED&height=110&section=footer" width="100%" alt="Footer banner"/>
-</p>
+---
+
+## 🎯 Currently Exploring
+
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Python+Problem+Solving;Data+Structures+%26+Algorithms;React+%26+Modern+Frontend;Node.js+%26+Backend+Development;Full+Stack+Application+Development](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=16\&duration=2500\&pause=1000\&color=60A5FA\&center=true\&vCenter=true\&width=600\&lines=Python+Problem+Solving;Data+Structures+%26+Algorithms;React+%26+Modern+Frontend;Node.js+%26+Backend+Development;Full+Stack+Application+Development)" alt="Current learning animation"/>
+\</p>
+
+- Python programming and problem-solving.
+- Data Structures and Algorithms.
+- React-based frontend development.
+- Node.js and Express backend development.
+- MongoDB and MySQL database management.
+
+---
+
+## 🌐 Let's Connect
+
+\<p align="center">   \<a href="[https://github.com/Paranjothi-Softdev](https://github.com/Paranjothi-Softdev)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/paranjothi-va/](https://www.linkedin.com/in/paranjothi-va/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>   \</a>   \<a href="[https://leetcode.com/u/ParanjothiCode/](https://leetcode.com/u/ParanjothiCode/)">     \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>   \</a>   \<a href="mailto\:paranjothi.career\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail"/>   \</a> \</p>
+
+\<p align="center">   \<i>"Dream big. Build consistently. Keep learning."\</i> \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:312E81,100:7C3AED&height=150&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0B1026,50:312E81,100:7C3AED\&height=150\&section=footer)" width="100%" alt="Purple animated footer"/> \</p>
