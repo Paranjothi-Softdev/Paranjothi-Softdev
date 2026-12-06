@@ -24,13 +24,22 @@ Hey! I'm **Paranjothi**, an MCA student at **Sathyabama Institute of Science and
   <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,express,mongodb,mysql,git,github,vscode&theme=dark" alt="Technology skills"/>
 </p>
 
+
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/Paranjothi-Softdev">GitHub</a> |
-  <a href="https://www.linkedin.com/in/paranjothi-va/">LinkedIn</a> |
-  <a href="https://leetcode.com/u/ParanjothiCode/">LeetCode</a> |
-  <a href="mailto:paranjothi.career@gmail.com">Email</a>
+  <a href="https://github.com/Paranjothi-Softdev">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/paranjothi-va/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:paranjothi.career@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/ParanjothiCode/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
 </p>
 
 ---
@@ -100,15 +109,19 @@ An application for managing inventory and stock information.
 
 ---
 
+
 ## 🧠 LeetCode Profile
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/ParanjothiCode?theme=dark&ext=heatmap" width="75%" alt="LeetCode statistics"/>
+  <img src="https://leetcard.jacoblin.cool/ParanjothiCode?theme=dark&ext=heatmap" width="85%" alt="LeetCode statistics"/>
 </p>
 
 <p align="center">
-  <a href="https://leetcode.com/u/ParanjothiCode/">Visit My LeetCode Profile</a>
+  <a href="https://leetcode.com/u/ParanjothiCode/">
+    <img src="https://img.shields.io/badge/Visit_My_LeetCode_Profile-Solve%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
 </p>
+
 
 ---
 
