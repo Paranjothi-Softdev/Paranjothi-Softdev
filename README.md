@@ -79,13 +79,16 @@ An application for managing inventory and stock information.
   <img width="75%" src="https://streak-stats.demolab.com?user=Paranjothi-Softdev&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
+
 ---
 
-## 🧊 3D Contribution Graph
+
+<h2 align="center">🌌 3D Contribution Galaxy</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Paranjothi-Softdev/Paranjothi-Softdev/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+  <img src="https://raw.githubusercontent.com/Paranjothi-Softdev/Paranjothi-Softdev/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
 </p>
+
 
 ---
 
