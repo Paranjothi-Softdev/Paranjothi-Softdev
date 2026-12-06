@@ -1,8 +1,4 @@
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=PARANJOTHI&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20MCA%20STUDENT&descAlignY=60&descSize=17" />
-</p>
-
 # 🌌 PARANJOTHI | Developer Portfolio
 
 <p align="center">
