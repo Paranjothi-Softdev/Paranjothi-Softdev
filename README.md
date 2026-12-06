@@ -1,6 +1,3 @@
-
-# 🌌 PARANJOTHI | Developer Portfolio
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,40:312E81,100:7C3AED&height=230&section=header&text=PARANJOTHI&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MCA%20Student&descSize=18&descAlignY=58" width="100%" alt="Animated purple developer banner"/>
 </p>
