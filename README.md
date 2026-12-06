@@ -32,3 +32,88 @@ Hey! I'm **Paranjothi**, an MCA student at **Sathyabama Institute of Science and
   <a href="https://leetcode.com/u/ParanjothiCode/">LeetCode</a> |
   <a href="mailto:paranjothi.career@gmail.com">Email</a>
 </p>
+
+---
+
+## 🚀 Featured Projects
+
+### 💼 Smart Job Application Tracker
+A React application to manage and track job applications.
+
+- Add, edit and delete applications.
+- Track application statuses.
+- Search, filter and sort applications.
+- Dashboard with application statistics.
+
+**Tech Stack:** React · JavaScript · CSS · LocalStorage
+
+### 🛒 E-Commerce Web Application
+A MERN stack application for online shopping.
+
+- Product catalogue and shopping cart.
+- User authentication.
+- REST API integration.
+- MongoDB database.
+
+**Tech Stack:** MongoDB · Express.js · React.js · Node.js
+
+### 📦 Inventory Management System
+An application for managing inventory and stock information.
+
+- Manage product details.
+- Track stock information.
+- Maintain supplier records.
+
+**Tech Stack:** Python · SQL
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Paranjothi-Softdev&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paranjothi-Softdev&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=Paranjothi-Softdev&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
+
+---
+
+## 🧊 3D Contribution Graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Paranjothi-Softdev/Paranjothi-Softdev/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+</p>
+
+---
+
+## 🐍 Contribution Snake Animation
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Paranjothi-Softdev/Paranjothi-Softdev/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake"/>
+</p>
+
+---
+
+## 🧠 LeetCode Profile
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/ParanjothiCode?theme=dark&ext=heatmap" width="75%" alt="LeetCode statistics"/>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/ParanjothiCode/">Visit My LeetCode Profile</a>
+</p>
+
+---
+
+<p align="center">
+  <i>Dream big. Build consistently. Keep learning.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:312E81,100:7C3AED&height=120&section=footer" width="100%" alt="Purple footer"/>
+</p>
+
