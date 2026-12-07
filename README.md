@@ -62,6 +62,12 @@ Hey! I'm **Paranjothi**, an MCA student at **Sathyabama Institute of Science and
   <a href="https://leetcode.com/u/ParanjothiCode/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
+  <a href="https://www.hackerrank.com/profile/paranjothigokul">
+    <img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+  </a>
+  <a href="https://www.codechef.com/users/paranjothichef">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+  </a>
 </p>
 
 ---
@@ -161,6 +167,54 @@ An application for managing inventory and stock information.
   <a href="https://leetcode.com/u/ParanjothiCode/">
     <img src="https://img.shields.io/badge/VISIT%20MY%20LEETCODE-SOLVE%20PROBLEMS-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
+</p>
+
+---
+
+<!-- =============== HACKERRANK =============== -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:134E5E,100:2EC866&height=80&section=header&text=HACKERRANK%20PROFILE&fontSize=30&fontColor=FFFFFF&animation=fadeIn"/>
+</p>
+
+<p align="center">
+  <a href="https://www.hackerrank.com/profile/paranjothigokul">
+    <img src="https://img.shields.io/badge/HackerRank-Visit%20My%20Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.hackerrank.com/profile/paranjothigokul">
+    <img src="https://skillicons.dev/icons?i=hackerrank&theme=dark" height="85" alt="HackerRank Logo"/>
+  </a>
+</p>
+
+<p align="center">
+  **Practising Python, Problem Solving and Programming Challenges.**
+</p>
+
+---
+
+<!-- =============== CODECHEF =============== -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3E2723,100:8D6E63&height=80&section=header&text=CODECHEF%20PROFILE&fontSize=30&fontColor=FFFFFF&animation=fadeIn"/>
+</p>
+
+<p align="center">
+  <a href="https://www.codechef.com/users/paranjothichef">
+    <img src="https://img.shields.io/badge/CodeChef-Visit%20My%20Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.codechef.com/users/paranjothichef">
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/codechef.svg" width="85" height="85" alt="CodeChef Logo"/>
+  </a>
+</p>
+
+<p align="center">
+  **Improving Competitive Programming and Algorithmic Problem Solving.**
 </p>
 
 ---
