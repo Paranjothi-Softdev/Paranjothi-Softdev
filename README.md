@@ -179,18 +179,14 @@ An application for managing inventory and stock information.
 
 <p align="center">
   <a href="https://www.hackerrank.com/profile/paranjothigokul">
-    <img src="https://img.shields.io/badge/HackerRank-Visit%20My%20Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+    <img src="https://hackerrank-stats-card.netlify.app/api/hackerrank-card?username=paranjothigokul" width="85%" alt="HackerRank Profile Statistics"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.hackerrank.com/profile/paranjothigokul">
-    <img src="https://skillicons.dev/icons?i=hackerrank&theme=dark" height="85" alt="HackerRank Logo"/>
+    <img src="https://img.shields.io/badge/VISIT%20MY%20HACKERRANK-SOLVE%20CHALLENGES-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
   </a>
-</p>
-
-<p align="center">
-  **Practising Python, Problem Solving and Programming Challenges.**
 </p>
 
 ---
@@ -203,18 +199,14 @@ An application for managing inventory and stock information.
 
 <p align="center">
   <a href="https://www.codechef.com/users/paranjothichef">
-    <img src="https://img.shields.io/badge/CodeChef-Visit%20My%20Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+    <img src="https://codechef-stats.tashif.codes/paranjothichef/stats/svg" width="85%" alt="CodeChef Profile Statistics"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.codechef.com/users/paranjothichef">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/codechef.svg" width="85" height="85" alt="CodeChef Logo"/>
+    <img src="https://img.shields.io/badge/VISIT%20MY%20CODECHEF-COMPETE%20NOW-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
   </a>
-</p>
-
-<p align="center">
-  **Improving Competitive Programming and Algorithmic Problem Solving.**
 </p>
 
 ---
